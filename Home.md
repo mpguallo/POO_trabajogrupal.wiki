@@ -38,21 +38,7 @@ La abstracción se logra mediante el uso de interfaces, que son definiciones de 
 
 **d).¿Por qué los lenguajes orientados a objetos dan soporte a la POO?**
 
-Los lenguajes orientados a objetos (POO) dan soporte a la programación orientada a objetos por las siguientes razones:
-
--Características clave de los lenguajes POO:
-
-Encapsulación: Los datos y métodos se agrupan en unidades modulares llamadas "objetos". Esto permite ocultar la implementación interna de un objeto, lo que facilita la reutilización y el mantenimiento del código.
-Herencia: Los objetos pueden heredar propiedades y métodos de otros objetos, lo que reduce la redundancia y facilita la creación de jerarquías de clases.
-Polimorfismo: Los objetos pueden responder de manera diferente a los mismos mensajes, dependiendo de su tipo. Esto permite escribir código más flexible y adaptable.
-
--Beneficios de la POO:
-
-Reutilización del código: Los objetos y clases se pueden reutilizar en diferentes proyectos, lo que ahorra tiempo y esfuerzo a los programadores.
-Mantenimiento del código: El código POO es más fácil de mantener y actualizar que el código procedural.
-Modularidad: Los programas POO son más modulares y fáciles de entender, lo que facilita la colaboración entre equipos de desarrollo.
-Escalabilidad: Los programas POO son más escalables y pueden adaptarse a cambios en los requisitos del sistema.
-
+Los lenguajes orientados a objetos brindan soporte a la Programación Orientada a Objetos (POO) porque están diseñados específicamente para facilitar la implementación de los principios y conceptos fundamentales de la POO. Esto incluye la encapsulación, la herencia y el polimorfismo, que son pilares de la POO y permiten una organización y estructuración más eficiente y modular del código. Además, los lenguajes orientados a objetos proporcionan características como clases y objetos, que son herramientas clave para trabajar con paradigmas de programación orientada a objetos.
 
 **e).¿En que contexto es apropiada aplicar cada una de los pilares fundamentales en la POO?**
 
