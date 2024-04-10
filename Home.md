@@ -52,20 +52,18 @@ Los lenguajes orientados a objetos brindan soporte a la Programación Orientada 
 
 2.Herencia:
 
--Reutilización de código: La herencia permite crear nuevas clases basadas en clases existentes, heredando sus atributos y métodos. Esto facilita la reutilización de código, ya que evita la duplicación de funcionalidad.
+-Contexto: Imagina que estás creando un sistema de gestión de empleados para una empresa.
 
--Estructuración jerárquica: La herencia se utiliza para organizar las clases en una estructura jerárquica que refleje las relaciones entre los distintos tipos de objetos en el sistema. Esto hace que el diseño del sistema sea más intuitivo y fácil de entender, ya que las clases pueden agruparse según sus similitudes y diferencias.
-
--Aplicación: Es apropiado aplicar la herencia cuando deseas reutilizar el código y modelar relaciones jerárquicas entre clases.
+-Ejemplo: Puedes tener una clase base llamada Empleado que contiene atributos y métodos comunes a todos los empleados, como nombre, apellido, calcularSalario(), etc. Luego, puedes crear clases derivadas como EmpleadoTiempoCompleto y EmpleadoTiempoParcial que hereden de la clase base Empleado. De esta manera, puedes reutilizar el código común a todos los empleados y, al mismo tiempo, agregar funcionalidades específicas para cada tipo de empleado.
 
 3.Polimorfismo:
 
--Contexto: El polimorfismo permite que objetos de diferentes clases se utilicen de manera intercambiable a través de una interfaz común.
+-Contexto: Supongamos que estás desarrollando un sistema de gestión de figuras geométricas.
 
--Flexibilidad y extensibilidad: Permite tratar objetos de diferentes clases de manera uniforme a través de una interfaz común. Esto proporciona flexibilidad y extensibilidad al código, ya que los objetos pueden intercambiarse en tiempo de ejecución sin necesidad de conocer su tipo específico.
+-Ejemplo: Puedes tener una interfaz común llamada FiguraGeometrica con un método calcularArea(). Luego, puedes tener diferentes clases que implementan esta interfaz, como Rectangulo, Circulo y Triangulo. Cada una de estas clases implementa el método calcularArea() de manera diferente según la fórmula específica para esa figura geométrica. Cuando necesitas calcular el área de una figura en tu sistema, puedes tratar todas las figuras como objetos de tipo FiguraGeometrica, lo que te permite utilizar polimorfismo para invocar el método calcularArea() independientemente del tipo específico de figura.
 
 4.Abstracción:
 
--Contexto: La abstracción se utiliza para modelar conceptos del mundo real mediante la creación de clases que representan entidades abstractas y eliminan los detalles innecesarios.
+-Contexto: Imagina que estás desarrollando un sistema de gestión de biblioteca.
 
--Aplicación: Es apropiado aplicar la abstracción cuando deseas simplificar la complejidad del sistema al centrarte en los aspectos más importantes y ocultar los detalles de implementación. Esto facilita la comprensión del sistema y permite realizar cambios sin afectar otras partes del código.
+-Ejemplo: Puedes crear una clase abstracta llamada MaterialBibliografico que representa el concepto abstracto de cualquier material en la biblioteca, como libros, revistas, etc. Esta clase puede contener métodos abstractos como prestar() y devolver(). Luego, puedes tener clases concretas como Libro y Revista que hereden de esta clase abstracta y proporcionen implementaciones específicas para los métodos prestar() y devolver(). De esta manera, puedes abstraer el concepto común de material bibliográfico y proporcionar una interfaz consistente para interactuar con cualquier tipo de material en la biblioteca.
