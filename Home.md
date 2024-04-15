@@ -1,5 +1,5 @@
 ## **Universidad Técnica Particular de Loja**
-                                                                Programación Orientada a Objetos
+                                                         "Programación Orientada a Objetos"
 
 -Integrantes: Santiago Rosales, Valentina Samaniego, Daniel Ludeña, Fernando Muñoz, Maria Paula Guallo.
 
