@@ -27,7 +27,9 @@ a) Realizar la búsqueda de información en las fuentes bibliográficas básicas
 
 * **Pregunta 2**
 
-b) Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
+b) Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO.
+
+                                                       **Sistema de reserva de vuelos**
 
 -Encapsulación: En este sistema, cada vuelo podría ser representado como un objeto, con atributos como número de vuelo, aerolínea, origen, destino, hora de salida, hora de llegada, etc. Estos detalles estarían encapsulados dentro del objeto vuelo.
 
