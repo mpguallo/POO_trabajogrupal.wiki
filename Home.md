@@ -3,6 +3,8 @@
 
 -Integrantes: Santiago Rosales, Valentina Samaniego, Daniel Ludeña, Fernando Muñoz, Maria Paula Guallo.
 
+-Docente: Ing. Wayner Xavier Bustamante 
+
 -Fecha:10/04/2024
 
 * **Pregunta 1**
