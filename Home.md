@@ -1,5 +1,5 @@
 ## **Universidad Técnica Particular de Loja**
-                                      "Programación Orientada a Objetos"
+                                         "Programación Orientada a Objetos"
 
 -Integrantes: Santiago Rosales, Valentina Samaniego, Daniel Ludeña, Fernando Muñoz, Maria Paula Guallo.
 
@@ -67,3 +67,4 @@ Los lenguajes orientados a objetos brindan soporte a la Programación Orientada 
 -Contexto: Imagina que estás desarrollando un sistema de gestión de biblioteca.
 
 -Ejemplo: Puedes crear una clase abstracta llamada MaterialBibliografico que representa el concepto abstracto de cualquier material en la biblioteca, como libros, revistas, etc. Esta clase puede contener métodos abstractos como prestar() y devolver(). Luego, puedes tener clases concretas como Libro y Revista que hereden de esta clase abstracta y proporcionen implementaciones específicas para los métodos prestar() y devolver(). De esta manera, puedes abstraer el concepto común de material bibliográfico y proporcionar una interfaz consistente para interactuar con cualquier tipo de material en la biblioteca.
+![POO](https://res.cloudinary.com/desh0qt8f/image/upload/v1713225996/ng30ejo6k6jzwufeionh.png)
