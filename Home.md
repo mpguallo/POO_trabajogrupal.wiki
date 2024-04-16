@@ -5,7 +5,8 @@
 
 -Fecha:10/04/2024
 
-1.Realizar la búsqueda de información en las fuentes bibliográficas básicas y/o complementación del plan docente acerca de los pilares fundamentales de Programación Orientada a Objetos. Y tomar los siguientes insumos para la elaboración del organizador gráfico:  
+**Pregunta 1**
+Realizar la búsqueda de información en las fuentes bibliográficas básicas y/o complementación del plan docente acerca de los pilares fundamentales de Programación Orientada a Objetos. Y tomar los siguientes insumos para la elaboración del organizador gráfico:  
 
 -¿Qué es POO? 
 
@@ -17,9 +18,9 @@
  
 -¿En qué contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO? 
 
-2.Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
+**Pregunta 2**
 
-**Ejemplo**
+Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
 
 -Encapsulación: En este sistema, cada vuelo podría ser representado como un objeto, con atributos como número de vuelo, aerolínea, origen, destino, hora de salida, hora de llegada, etc. Estos detalles estarían encapsulados dentro del objeto vuelo.
 
