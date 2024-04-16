@@ -7,7 +7,8 @@
 
 
 
-2. Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
+2.Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
+
 **Ejemplo**
 
 -Encapsulación: En este sistema, cada vuelo podría ser representado como un objeto, con atributos como número de vuelo, aerolínea, origen, destino, hora de salida, hora de llegada, etc. Estos detalles estarían encapsulados dentro del objeto vuelo.
