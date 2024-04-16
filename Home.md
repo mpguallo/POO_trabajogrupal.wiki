@@ -5,7 +5,8 @@
 
 -Fecha:10/04/2024
 
-**Pregunta 1**
+* **Pregunta 1**
+
 Realizar la búsqueda de información en las fuentes bibliográficas básicas y/o complementación del plan docente acerca de los pilares fundamentales de Programación Orientada a Objetos. Y tomar los siguientes insumos para la elaboración del organizador gráfico:  
 
 -¿Qué es POO? 
@@ -18,7 +19,7 @@ Realizar la búsqueda de información en las fuentes bibliográficas básicas y/
  
 -¿En qué contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO? 
 
-**Pregunta 2**
+* **Pregunta 2**
 
 Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
 
