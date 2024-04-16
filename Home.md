@@ -5,7 +5,13 @@
 
 -Fecha:10/04/2024
 
+1.Realizar la búsqueda de información en las fuentes bibliográficas básicas y/o complementación del plan docente acerca de los pilares fundamentales de Programación Orientada a Objetos. Y tomar los siguientes insumos para la elaboración del organizador gráfico:  
 
+-¿Qué es POO? 
+-¿Cuáles son los pilares fundamentales de la POO? 
+-¿Cuáles son las definiciones cada pilar fundamental de la POO? 
+-¿Por qué los lenguajes orientados a objetos dan soporte a la POO? 
+-¿En qué contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO? 
 
 2.Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO
 
